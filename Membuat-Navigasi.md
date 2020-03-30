@@ -6,6 +6,7 @@ Membuat navigasi :
 
 2.Setting ulang tampilan awal yang ada pada halamanutama.html
 Membuat HOME dan Student yang akan dijadikan link urlnya
+
 <img width="540" alt="1" src="https://user-images.githubusercontent.com/62320636/77918079-97418a00-72c5-11ea-8b6e-2fdff6a71efd.PNG">
 
 3.Hasil nya
