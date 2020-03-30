@@ -35,10 +35,14 @@ Membuat HOME dan Student yang akan dijadikan link urlnya
 
 
 9.Lalu untuk membuat pada halaman komponen masing masing yaitu dengan routerlink pada setiap komponen
+
 <img width="458" alt="9" src="https://user-images.githubusercontent.com/62320636/77921885-83e4ed80-72ca-11ea-98c6-0e452b70c041.PNG">
 
 10.Hasil pada  tiap tiap komponen yang sudah di router  pada halamannya masing-masing,yang pada dasarnya sama.
+
 <img width="314" alt="8" src="https://user-images.githubusercontent.com/62320636/77921878-82b3c080-72ca-11ea-98cb-e552c1c8aecf.PNG">
+
 <img width="304" alt="10" src="https://user-images.githubusercontent.com/62320636/77921891-85161a80-72ca-11ea-9bd7-2607a39f7a6a.PNG">
+
 <img width="310" alt="101" src="https://user-images.githubusercontent.com/62320636/77921867-80516680-72ca-11ea-8a51-44666fdeadfe.PNG">
 
