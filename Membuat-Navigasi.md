@@ -43,6 +43,5 @@ Membuat HOME dan Student yang akan dijadikan link urlnya
 <img width="314" alt="8" src="https://user-images.githubusercontent.com/62320636/77921878-82b3c080-72ca-11ea-98cb-e552c1c8aecf.PNG">
 
 <img width="304" alt="10" src="https://user-images.githubusercontent.com/62320636/77921891-85161a80-72ca-11ea-9bd7-2607a39f7a6a.PNG">
-
 <img width="310" alt="101" src="https://user-images.githubusercontent.com/62320636/77921867-80516680-72ca-11ea-8a51-44666fdeadfe.PNG">
 
